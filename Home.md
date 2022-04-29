@@ -9,3 +9,5 @@ Interne link naar contactpagina
 [[test]]
 
 [[Contact]] of [[contact]]
+
+[[Klik hier|Contact#Socials]]
